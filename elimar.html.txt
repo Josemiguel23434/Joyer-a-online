@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elimar Joyería</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0e0e0e;
+      color: #fff;
+    }
+    header {
+      background: linear-gradient(90deg, #111, #222);
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #bfa14a;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      color: #d4af37;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1em;
+      color: #aaa;
+      margin-top: 5px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      background: #111;
+      border-bottom: 1px solid #333;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #d4af37;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1606761568499-6d2451b23c34?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero h2 {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border: 1px solid #d4af37;
+      border-radius: 10px;
+      font-size: 2em;
+      color: #fff;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      padding: 50px;
+    }
+    .producto {
+      background: #1a1a1a;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+      border: 1px solid #333;
+    }
+    .producto:hover {
+      transform: translateY(-10px);
+      border: 1px solid #d4af37;
+    }
+    .producto img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .producto h3 {
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+    .producto p {
+      color: #bbb;
+      font-size: 0.9em;
+      margin-bottom: 15px;
+    }
+    .btn {
+      background: #d4af37;
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 2px solid #bfa14a;
+    }
+    footer p {
+      color: #777;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Elimar Joyería</h1>
+    <p>Elegancia y lujo en cada detalle</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Colección</a>
+    <a href="#">Sobre Nosotros</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Descubre la joya perfecta para ti</h2>
+  </section>
+
+  <section class="productos">
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1617038220319-f0b0f8eeb26c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Anillo de oro">
+      <h3>Anillo de Oro</h3>
+      <p>Un diseño único que resalta tu elegancia.</p>
+      <button class="btn">Comprar</button>
+    </div>
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1599643478518-5e1d9b41942d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Collar de diamantes">
+      <h3>Collar de Diamantes</h3>
+      <p>Brillo y distinción en cada ocasión.</p>
+      <button class="btn">Comprar</button>
+    </div>
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1612817159949-304e0780f3e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pulsera de lujo">
+      <h3>Pulsera de Lujo</h3>
+      <p>Sutileza y clase en una sola pieza.</p>
+      <button class="btn">Comprar</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Elimar Joyería | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
